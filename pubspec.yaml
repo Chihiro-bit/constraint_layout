@@ -5,9 +5,9 @@ description: >-
   chains, bias, matchConstraint sizing, zIndex, and scroll support — all
   via a single custom RenderBox with topological dependency resolution.
 version: 1.0.0
-homepage: https://github.com/your-org/flutter_constraint_layout
-repository: https://github.com/your-org/flutter_constraint_layout
-issue_tracker: https://github.com/your-org/flutter_constraint_layout/issues
+homepage: https://github.com/Chihiro-bit/constraint_layout
+repository: https://github.com/Chihiro-bit/constraint_layout
+issue_tracker: https://github.com/Chihiro-bit/constraint_layout/issues
 
 environment:
   sdk: ^3.11.5
