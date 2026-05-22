@@ -1,0 +1,24 @@
+name: constraint_layout
+description: >-
+  A Flutter layout widget inspired by Android's ConstraintLayout. Position
+  children with constraint anchors (parent/sibling edges), guidelines,
+  chains, bias, matchConstraint sizing, zIndex, and scroll support — all
+  via a single custom RenderBox with topological dependency resolution.
+version: 1.0.0
+homepage: https://github.com/your-org/flutter_constraint_layout
+repository: https://github.com/your-org/flutter_constraint_layout
+issue_tracker: https://github.com/your-org/flutter_constraint_layout/issues
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:

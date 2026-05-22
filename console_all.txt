@@ -1,0 +1,192 @@
+Total messages: 99 (Errors: 0, Warnings: 0)
+Returning 189 messages for level "debug"
+
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#e8360 relayoutBoundary=up17 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#7b4e6 relayoutBoundary=up16 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#95fb9 relayoutBoundary=up15 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#cc765 relayoutBoundary=up14 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#00182 relayoutBoundary=up13 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#c8dd8 relayoutBoundary=up12 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d709f relayoutBoundary=up11 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#b8bee relayoutBoundary=up10 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#44143 relayoutBoundary=up9 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#96b64 relayoutBoundary=up8 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#03f69 relayoutBoundary=up7 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#55323 relayoutBoundary=up6 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#fda00 relayoutBoundary=up5 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#9fe1c relayoutBoundary=up4 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#46385 relayoutBoundary=up3 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d0802 relayoutBoundary=up2 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#1a948 relayoutBoundary=up24 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#665b5 relayoutBoundary=up23 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#221a7 relayoutBoundary=up22 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderInkFeatures#a0c77 relayoutBoundary=up21 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#e5774 relayoutBoundary=up20 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPhysicalShape#758c8 relayoutBoundary=up19 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#8109d relayoutBoundary=up18 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#e8360 relayoutBoundary=up17 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#7b4e6 relayoutBoundary=up16 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#95fb9 relayoutBoundary=up15 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#cc765 relayoutBoundary=up14 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#00182 relayoutBoundary=up13 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#c8dd8 relayoutBoundary=up12 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d709f relayoutBoundary=up11 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#b8bee relayoutBoundary=up10 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#44143 relayoutBoundary=up9 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#96b64 relayoutBoundary=up8 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#03f69 relayoutBoundary=up7 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#55323 relayoutBoundary=up6 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#fda00 relayoutBoundary=up5 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#9fe1c relayoutBoundary=up4 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#46385 relayoutBoundary=up3 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d0802 relayoutBoundary=up2 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#1a948 relayoutBoundary=up24 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#665b5 relayoutBoundary=up23 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#221a7 relayoutBoundary=up22 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderInkFeatures#a0c77 relayoutBoundary=up21 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#e5774 relayoutBoundary=up20 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPhysicalShape#758c8 relayoutBoundary=up19 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#8109d relayoutBoundary=up18 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#e8360 relayoutBoundary=up17 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#7b4e6 relayoutBoundary=up16 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#95fb9 relayoutBoundary=up15 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#cc765 relayoutBoundary=up14 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#00182 relayoutBoundary=up13 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#c8dd8 relayoutBoundary=up12 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d709f relayoutBoundary=up11 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#b8bee relayoutBoundary=up10 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#44143 relayoutBoundary=up9 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#96b64 relayoutBoundary=up8 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#03f69 relayoutBoundary=up7 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#55323 relayoutBoundary=up6 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#fda00 relayoutBoundary=up5 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#9fe1c relayoutBoundary=up4 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#46385 relayoutBoundary=up3 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d0802 relayoutBoundary=up2 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#95fb9 relayoutBoundary=up15 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#cc765 relayoutBoundary=up14 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#00182 relayoutBoundary=up13 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#c8dd8 relayoutBoundary=up12 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d709f relayoutBoundary=up11 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#b8bee relayoutBoundary=up10 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#44143 relayoutBoundary=up9 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#96b64 relayoutBoundary=up8 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#03f69 relayoutBoundary=up7 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#55323 relayoutBoundary=up6 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#fda00 relayoutBoundary=up5 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#9fe1c relayoutBoundary=up4 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#46385 relayoutBoundary=up3 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#d0802 relayoutBoundary=up2 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#70cf3 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[DEBUG] Injecting <script> tag. Using callback. @ http://localhost:8765/flutter_bootstrap.js:0
+[LOG] ══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════ @ http://localhost:8765/main.dart.js:49220
+[LOG] The following assertion was thrown during performLayout(): @ http://localhost:8765/main.dart.js:49220
+[LOG] ConstraintLayout: Circular dependency detected. @ http://localhost:8765/main.dart.js:49220
+[LOG] Widgets involved in the cycle: id("ca"), id("cb"), id("cc") @ http://localhost:8765/main.dart.js:49220
+[LOG] Ensure no two widgets are mutually constrained to each other. @ http://localhost:8765/main.dart.js:49220
+[LOG]  @ http://localhost:8765/main.dart.js:49220
+[LOG] Widget creation tracking is currently disabled. Enabling it enables improved error messages. It can @ http://localhost:8765/main.dart.js:49220
+[LOG] be enabled by passing `--track-widget-creation` to `flutter run` or `flutter test`. @ http://localhost:8765/main.dart.js:49220
+[LOG]  @ http://localhost:8765/main.dart.js:49220
+[LOG] When the exception was thrown, this was the stack @ http://localhost:8765/main.dart.js:49220
+[LOG]  @ http://localhost:8765/main.dart.js:49220
+[LOG] The following RenderObject was being processed when the exception was fired: RenderConstraintLayout#ba4d5 relayoutBoundary=up26 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE: @ http://localhost:8765/main.dart.js:49220
+[LOG]   creator: ConstraintLayout ← SizedBox ← Column ← Padding ← Semantics ← DefaultTextStyle ← @ http://localhost:8765/main.dart.js:49220
+[LOG]     AnimatedDefaultTextStyle ← _InkFeatures-[GlobalKey#d9aee ink renderer] ← @ http://localhost:8765/main.dart.js:49220
+[LOG]     NotificationListener<LayoutChangedNotification> ← CustomPaint ← _ShapeBorderPaint ← PhysicalShape @ http://localhost:8765/main.dart.js:49220
+[LOG]     ← ⋯ @ http://localhost:8765/main.dart.js:49220
+[LOG]   parentData: <none> (can use size) @ http://localhost:8765/main.dart.js:49220
+[LOG]   constraints: BoxConstraints(0.0<=w<=760.0, h=60.0) @ http://localhost:8765/main.dart.js:49220
+[LOG]   size: MISSING @ http://localhost:8765/main.dart.js:49220
+[LOG] This RenderObject had the following descendants (showing up to depth 5): @ http://localhost:8765/main.dart.js:49220
+[LOG]     child 1: RenderConstrainedBox#6cf17 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]       child: RenderDecoratedBox#3a36b NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]         child: RenderPadding#5614f NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]           child: RenderPositionedBox#edb0a NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]             child: RenderParagraph#8f905 NEEDS-LAYOUT NEEDS-PAINT @ http://localhost:8765/main.dart.js:49220
+[LOG]     child 2: RenderConstrainedBox#663ad NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]       child: RenderDecoratedBox#b2ba9 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]         child: RenderPadding#80ec1 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]           child: RenderPositionedBox#55c63 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]             child: RenderParagraph#63b02 NEEDS-LAYOUT NEEDS-PAINT @ http://localhost:8765/main.dart.js:49220
+[LOG]     child 3: RenderConstrainedBox#650e8 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]       child: RenderDecoratedBox#35d16 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]         child: RenderPadding#50f93 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]           child: RenderPositionedBox#dce69 NEEDS-LAYOUT NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE @ http://localhost:8765/main.dart.js:49220
+[LOG]             child: RenderParagraph#dcff6 NEEDS-LAYOUT NEEDS-PAINT @ http://localhost:8765/main.dart.js:49220
+[LOG] ════════════════════════════════════════════════════════════════════════════════════════════════════ @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderConstraintLayout#ba4d5 relayoutBoundary=up26 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderConstrainedBox#d2744 relayoutBoundary=up25 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#340ba relayoutBoundary=up24 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#b062f relayoutBoundary=up23 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#34b14 relayoutBoundary=up22 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderInkFeatures#48545 relayoutBoundary=up21 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#4694a relayoutBoundary=up20 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPhysicalShape#da903 relayoutBoundary=up19 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#a6007 relayoutBoundary=up18 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#22300 relayoutBoundary=up17 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#ddbd2 relayoutBoundary=up16 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#77117 relayoutBoundary=up15 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#6ce7f relayoutBoundary=up14 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#b253c relayoutBoundary=up13 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#1244b relayoutBoundary=up12 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#8a77d relayoutBoundary=up11 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#e3358 relayoutBoundary=up10 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#3a6dc relayoutBoundary=up9 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#c5441 relayoutBoundary=up8 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#17370 relayoutBoundary=up7 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#c5304 relayoutBoundary=up6 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#58257 relayoutBoundary=up5 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#42cb1 relayoutBoundary=up4 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#671c8 relayoutBoundary=up3 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#df59a relayoutBoundary=up2 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#53c33 relayoutBoundary=up1 NEEDS-PAINT NEEDS-COMPOSITING-BITS-UPDATE" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#53c33 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderConstrainedBox#d2744 relayoutBoundary=up25 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#340ba relayoutBoundary=up24 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#b062f relayoutBoundary=up23 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#34b14 relayoutBoundary=up22 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderInkFeatures#48545 relayoutBoundary=up21 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#4694a relayoutBoundary=up20 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPhysicalShape#da903 relayoutBoundary=up19 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#a6007 relayoutBoundary=up18 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#22300 relayoutBoundary=up17 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderFlex#ddbd2 relayoutBoundary=up16 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPadding#77117 relayoutBoundary=up15 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderSingleChildViewport#6ce7f relayoutBoundary=up14 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderIgnorePointer#b253c relayoutBoundary=up13 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsAnnotations#1244b relayoutBoundary=up12 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#8a77d relayoutBoundary=up11 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#e3358 relayoutBoundary=up10 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#3a6dc relayoutBoundary=up9 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: _RenderScrollSemantics#c5441 relayoutBoundary=up8 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#17370 relayoutBoundary=up7 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderCustomPaint#c5304 relayoutBoundary=up6 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderMouseRegion#58257 relayoutBoundary=up5 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#42cb1 relayoutBoundary=up4 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderSemanticsGestureHandler#671c8 relayoutBoundary=up3 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderPointerListener#df59a relayoutBoundary=up2 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#53c33 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed: "RenderBox was not laid out: RenderRepaintBoundary#53c33 relayoutBoundary=up1 NEEDS-PAINT" @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220
+[LOG] Another exception was thrown: Assertion failed @ http://localhost:8765/main.dart.js:49220

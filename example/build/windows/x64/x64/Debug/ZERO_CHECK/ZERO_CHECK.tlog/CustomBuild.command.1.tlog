@@ -1,0 +1,10 @@
+^E:\WORD\FLUTTERPRO\CONSTRAINT_LAYOUT\EXAMPLE\BUILD\WINDOWS\X64\CMAKEFILES\B24DAF16C839FEBCA62DBBFB73A1A90E\GENERATE.STAMP.RULE
+setlocal
+D:\VisualStudio\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe -SE:/Word/FlutterPro/constraint_layout/example/windows -BE:/Word/FlutterPro/constraint_layout/example/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Word/FlutterPro/constraint_layout/example/build/windows/x64/constraint_layout.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

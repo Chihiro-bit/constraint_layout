@@ -1,0 +1,10 @@
+^E:\WORD\FLUTTERPRO\CONSTRAINT_LAYOUT\EXAMPLE\BUILD\WINDOWS\X64\CMAKEFILES\B24DAF16C839FEBCA62DBBFB73A1A90E\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

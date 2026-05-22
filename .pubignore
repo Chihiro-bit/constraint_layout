@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+
+# Example app (consumers don't need the demo app)
+example/
+
+# Test suite
+test/
+
+# Screenshots and development notes
+*.png
+*.txt
+*.iml
+pubspec.lock
+
+# IDE / OS metadata
+.dart_tool/
+.idea/
+.vscode/
+.DS_Store
